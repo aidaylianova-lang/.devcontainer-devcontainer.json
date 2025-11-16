@@ -1,0 +1,28 @@
+json
+{
+    "name": "Android Development Environment",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+    "features": {
+        "ghcr.io/devcontainers/features/java:1": {
+            "version": "17"
+        },
+        "ghcr.io/devcontainers/features/android-sdk:1": {
+            "version": "latest",
+            "cmdline_tools_version": "latest",
+            "build_tools_version": "34.0.0",
+            "ndk_version": "latest"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "mathiasfrohlich.Kotlin",
+                "ms-vscode.vscode-gradle",
+                "naco-siren.gradle-language",
+                "vscjava.vscode-java-pack"
+            ]
+        }
+    },
+    "postCreateCommand": "echo 'Android environment ready!'",
+    "remoteUser": "vscode"
+}
